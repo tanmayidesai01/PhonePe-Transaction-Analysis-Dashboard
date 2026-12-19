@@ -17,3 +17,6 @@ This interactive dashboard provides insights into transaction performance, custo
 Power BI | Power Query | DAX | Data Cleaning | Data Modeling | Data Visualization
 
 This project helped me strengthen my skills in data analysis, dashboard development, and turning raw transaction data into meaningful business insights
+
+<img width="657" height="365" alt="image" src="https://github.com/user-attachments/assets/646da59c-416a-4ca9-8331-29d952641a08" />
+
