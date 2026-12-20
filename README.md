@@ -60,33 +60,6 @@ All_Users (1) ───────< All_Transactions (many) >──────
 
 ---
 
-## 🧮 DAX Measures
-
-```DAX
-Total Transaction Value = SUM(All_Transactions[Amount])
-
-Total Transactions = COUNT(All_Transactions[Transaction_ID])
-
-Successful Transaction =
-    CALCULATE([Total Transactions], All_Transactions[Payment_Status] = "Successful")
-
-Success Rate = DIVIDE([Successful Transaction], [Total Transactions])
-
-Total Users = DISTINCTCOUNT(All_Users[User_ID])
-
-Average Transactions Per User = DIVIDE([Total Transactions], [Total Users])
-
-Trans Value PM = CALCULATE([Total Transaction Value], DATEADD(Date_Table[Date], -1, MONTH))
-
-Trans Value MOM% = DIVIDE([Total Transaction Value] - [Trans Value PM], [Trans Value PM], 0)
-
-Total Trans PM = CALCULATE([Total Transactions], DATEADD(Date_Table[Date], -1, MONTH))
-
-Total Trans MOM% = DIVIDE([Total Transactions] - [Total Trans PM], [Total Trans PM], 0)
-```
-
----
-
 ## 📊 Dashboard Components
 
 **KPI cards**
@@ -130,26 +103,6 @@ An additional page shows **Total Transactions by Service Type**.
 - Custom **Date table** creation
 - **DAX** (CALCULATE, DIVIDE, DISTINCTCOUNT, DATEADD, MoM% time intelligence)
 - Interactive dashboard design with slicers, KPI cards and custom visuals
-
----
-
-## 🚀 How to Use
-
-1. Download `Phonepe_Dashboard_Power_BI.pbix`
-2. Open it in **Power BI Desktop** (free from Microsoft)
-3. If prompted, update the data source path to your local copy of `Phonepe-Final-Dataset.xlsx` (**Home → Transform data → Data source settings**)
-4. Use the slicers to explore the dashboard
-
----
-
-## 📁 Repository Structure
-
-```
-├── Phonepe_Dashboard_Power_BI.pbix
-├── Phonepe-Final-Dataset.xlsx
-├── dashboard_preview.png
-└── README.md
-```
 
 ---
 
