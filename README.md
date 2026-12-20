@@ -2,7 +2,7 @@
 
 An interactive **Power BI** dashboard analysing **300,000 digital payment transactions** and **107,658 users** of a PhonePe-style payments platform for the year 2024. It covers transaction value, success rate, service mix, monthly trends, user demographics and top customers.
 
-![Dashboard Preview](dashboard_preview.png)
+<img width="657" height="365" alt="Screenshot 2026-12-19 103835" src="https://github.com/user-attachments/assets/87adb91a-43d1-4431-b2ab-aac9ceeb1f05" />
 
 ---
 
